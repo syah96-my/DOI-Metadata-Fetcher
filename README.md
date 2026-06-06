@@ -11,7 +11,11 @@ DOI Finder is a small PHP tool that fetches article metadata and references from
 
 ## Screenshots
 
-Screenshots can be placed in the `screenshots/` folder.
+![DOI Finder metadata view](screenshots/Screenshot%202026-06-06%20202950.png)
+
+![DOI Finder deposit status view](screenshots/Screenshot%202026-06-06%20202956.png)
+
+![DOI Finder reference view](screenshots/Screenshot%202026-06-06%20203002.png)
 
 ## Setup
 
