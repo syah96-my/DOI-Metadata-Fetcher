@@ -38,14 +38,6 @@ SHERPA_ROMEO_API_KEY=your-sherpa-romeo-api-key
 UNPAYWALL_EMAIL=you@example.com
 ```
 
-## Run Locally
-
-Place this folder in a PHP-enabled web server directory and open:
-
-```text
-http://localhost/tools/doi_finder/
-```
-
 ## GitHub Safety
 
 The real `bib_api/config.php` file is ignored by Git so API keys and personal email addresses are not committed.
