@@ -1,0 +1,6 @@
+bib_api/config.php
+.env
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
